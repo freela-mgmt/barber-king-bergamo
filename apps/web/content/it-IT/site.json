@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "title": "Barber King | Taglio e barba a Bergamo",
+    "description": "Barber King in Via Promessi Sposi 19B, Bergamo. Taglio, barba e styling su appuntamento: app ufficiale, WhatsApp, orari e lavori dal profilo Instagram."
+  },
+  "brand": {
+    "name": "Barber King",
+    "location": "Bergamo",
+    "address": "Via Promessi Sposi 19B, 24127 Bergamo",
+    "phone": "+393517736361",
+    "phoneLabel": "+39 351 773 6361",
+    "email": "domenicobarberking@yahoo.com",
+    "whatsapp": "https://wa.me/393517736361",
+    "instagram": "https://www.instagram.com/ilbarberking/",
+    "apple": "https://apps.apple.com/it/app/barber-king-barbiere-bg/id6784428204",
+    "android": "https://play.google.com/store/apps/details?id=it.barberking.app",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Barber+King+Via+Promessi+Sposi+19B+Bergamo"
+  },
+  "nav": [
+    {
+      "label": "Il salone",
+      "href": "#salone"
+    },
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "Dove siamo",
+      "href": "#dove-siamo"
+    },
+    {
+      "label": "Galleria",
+      "href": "#galleria"
+    },
+    {
+      "label": "Orari",
+      "href": "#orari"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "eyebrow": "VILLAGGIO DEGLI SPOSI · BERGAMO",
+    "lines": [
+      "BARBER",
+      "KING A",
+      "BERGAMO"
+    ],
+    "text": "Taglio, barba e styling in Via Promessi Sposi 19B, nel Villaggio degli Sposi a Bergamo. Si riceve su appuntamento: usa l’app ufficiale Barber King oppure contatta direttamente il salone per informazioni.",
+    "mobileText": "Taglio, barba e styling in Via Promessi Sposi 19B, a Bergamo. Si riceve su appuntamento: prenota dall’app ufficiale o contatta direttamente il salone.",
+    "notice": "SI RICEVE SU APPUNTAMENTO",
+    "noticeText": "App ufficiale Barber King · contatto diretto"
+  },
+  "reels": {
+    "eyebrow": "DAL PROFILO UFFICIALE",
+    "title": "Barber King, in video.",
+    "text": "Taglio, barba e styling nei video pubblicati dal salone fra il 2023 e il 2025. Le anteprime sono illustrative; apri i contenuti originali nel player Instagram.",
+    "videos": [
+      {
+        "code": "DQMeBXAjP8Q",
+        "title": "Dal salone · ottobre 2025",
+        "photo": "12706272"
+      },
+      {
+        "code": "C7QiBnbIiln",
+        "title": "Taper-transformation · maggio 2024",
+        "photo": "10003357"
+      },
+      {
+        "code": "C1WdscZouPn",
+        "title": "Best of 2023 · dicembre 2023",
+        "photo": "7518742"
+      },
+      {
+        "code": "CyjGaeJIwMf",
+        "title": "Burst Mohawk · ottobre 2023",
+        "photo": "38139479"
+      },
+      {
+        "code": "CxvmmGKoDun",
+        "title": "Da mullet a buzz cut · settembre 2023",
+        "photo": "9709013"
+      }
+    ],
+    "hint": "Scorri per vedere gli altri video"
+  },
+  "story": {
+    "title": "Il salone, in tre informazioni.",
+    "scenes": [
+      {
+        "title": "BARBER KING A BERGAMO",
+        "text": "Un indirizzo: Via Promessi Sposi 19B, nel Villaggio degli Sposi. Si riceve su appuntamento.",
+        "photo": "illustrative-room"
+      },
+      {
+        "title": "TAGLIO, BARBA E STYLING",
+        "text": "Dai tagli alle rifiniture della barba: i lavori e le tecniche sono raccontati dal profilo ufficiale ilbarberking.",
+        "photo": "7518736"
+      },
+      {
+        "title": "PRENOTA DALL’APP UFFICIALE",
+        "text": "Scegli servizio, data e orario disponibili nell’app Barber King. Per informazioni puoi usare il contatto diretto del salone.",
+        "photo": "38139479"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "I SERVIZI",
+    "title": "Taglio e barba.",
+    "text": "Le categorie confermate dai lavori e dall’app ufficiale. Servizi, prezzi indicativi e disponibilità si consultano nell’app; chiedi conferma prima di prenotare.",
+    "tabs": [
+      {
+        "label": "Taglio e styling",
+        "items": [
+          {
+            "title": "Taglio capelli",
+            "text": "Scopri i tagli pubblicati dal salone e consulta i servizi disponibili nell’app."
+          },
+          {
+            "title": "Styling",
+            "text": "Il profilo ufficiale mostra anche contenuti dedicati alla messa in piega e allo styling."
+          }
+        ]
+      },
+      {
+        "label": "Barba",
+        "items": [
+          {
+            "title": "Cura e rifinitura della barba",
+            "text": "Guarda i lavori originali e verifica nell’app quale servizio prenotare."
+          },
+          {
+            "title": "Informazioni sui servizi",
+            "text": "Per richieste specifiche contatta direttamente il salone."
+          }
+        ]
+      }
+    ],
+    "priceLabel": "Prezzi nell’app",
+    "action": "APRI L’APP UFFICIALE"
+  },
+  "gallery": {
+    "eyebrow": "LA GALLERIA",
+    "title": "Guarda il profilo da vicino.",
+    "note": "Anteprime illustrative. Ogni scheda apre il post originale del salone; non sono fotografie di lavori realizzati da Barber King.",
+    "now": "DAL PROFILO BARBER KING",
+    "keep": "CONTINUA A SCORRERE",
+    "open": "APRI IL POST SELEZIONATO",
+    "photos": [
+      {
+        "code": "DUqT92ejFPn",
+        "title": "Curly-Taper · febbraio 2026",
+        "photo": "12706272"
+      },
+      {
+        "code": "Dfc4bHeohCS",
+        "title": "Modern mullet · novembre 2026",
+        "photo": "10003357"
+      },
+      {
+        "code": "DdZFBI2oVng",
+        "title": "Modern mullet · settembre 2026",
+        "photo": "7518742"
+      },
+      {
+        "code": "DbbDZPXDLnA",
+        "title": "Dal profilo · luglio 2026",
+        "photo": "12706272"
+      },
+      {
+        "code": "DZaTvwqswlD",
+        "title": "Dal profilo · giugno 2026",
+        "photo": "38139479"
+      },
+      {
+        "code": "DVwaJL4jPGX",
+        "title": "Dal profilo · marzo 2026",
+        "photo": "10003357"
+      },
+      {
+        "code": "DEzcR05ozcV",
+        "title": "Mid-Fade · gennaio 2025",
+        "photo": "12706272"
+      },
+      {
+        "code": "C_x2OcAIjhY",
+        "title": "Dal profilo · settembre 2024",
+        "photo": "7518736"
+      },
+      {
+        "code": "C7QiBnbIiln",
+        "title": "Taper-transformation · maggio 2024",
+        "photo": "7518742"
+      },
+      {
+        "code": "DQZRflVjLzK",
+        "title": "King’s Mullet · ottobre 2025",
+        "photo": "9709013"
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "DOVE SIAMO",
+    "title": "UN SALONE. A BERGAMO.",
+    "text": "Il recapito e l’indirizzo pubblicati dal salone. Per raggiungerci apri la mappa; per prenotare usa l’app ufficiale o il contatto diretto.",
+    "addressTitle": "Villaggio degli Sposi",
+    "mapAction": "INDICAZIONI",
+    "appTitle": "L’app Barber King",
+    "appText": "L’app ufficiale permette di consultare servizi, scegliere gli orari disponibili e gestire gli appuntamenti.",
+    "appAction": "SCEGLI LA TUA PIATTAFORMA"
+  },
+  "booking": {
+    "eyebrow": "L’APP UFFICIALE",
+    "title": "Il tuo appuntamento, nell’app.",
+    "text": "Il salone ha già un’app dedicata. Qui trovi i collegamenti alle piattaforme ufficiali; la prenotazione avviene nell’app del salone.",
+    "steps": [
+      {
+        "title": "Scegli il servizio",
+        "text": "Consulta le prestazioni e i prezzi indicativi pubblicati nell’app."
+      },
+      {
+        "title": "Scegli data e orario",
+        "text": "Controlla gli slot disponibili e conferma l’appuntamento."
+      },
+      {
+        "title": "Gestisci la prenotazione",
+        "text": "Dall’app puoi consultare, modificare o disdire i tuoi appuntamenti."
+      }
+    ],
+    "support": "Supporto app:",
+    "supportScope": "Per informazioni sui trattamenti e sugli appuntamenti usa il contatto diretto del salone."
+  },
+  "hours": {
+    "eyebrow": "GLI ORARI",
+    "title": "Prima di passare.",
+    "note": "Orari ordinari dalla bio e dall’app ufficiali. Le variazioni festive sono riportate nel post del 1 dicembre 2026: conferma disponibilità e chiusure con il salone.",
+    "cards": [
+      {
+        "title": "Orari ordinari",
+        "rows": [
+          {
+            "label": "Martedì–venerdì",
+            "hours": "08:00–12:00 · 14:00–19:00"
+          },
+          {
+            "label": "Sabato",
+            "hours": "08:00–18:00"
+          },
+          {
+            "label": "Domenica e lunedì",
+            "hours": "Chiuso"
+          }
+        ]
+      },
+      {
+        "title": "Festività natalizie",
+        "rows": [
+          {
+            "label": "24 dicembre",
+            "hours": "08:00–12:00 · 14:00–19:00"
+          },
+          {
+            "label": "25 e 26 dicembre",
+            "hours": "Chiuso"
+          }
+        ]
+      },
+      {
+        "title": "Capodanno e gennaio",
+        "rows": [
+          {
+            "label": "31 dicembre",
+            "hours": "08:00–12:00"
+          },
+          {
+            "label": "1, 2 e 6 gennaio",
+            "hours": "Chiuso"
+          }
+        ]
+      }
+    ],
+    "source": "https://www.instagram.com/p/DgaXFtDon-p/",
+    "sourceLabel": "Post ufficiale · 1 dicembre 2026",
+    "holidayNote": "Il post indica anche la chiusura dell’8 dicembre. Le date di gennaio si riferiscono al periodo festivo successivo al post; conferma sempre con il salone."
+  },
+  "faq": {
+    "eyebrow": "PRIMA DELL’APPUNTAMENTO",
+    "title": "Due informazioni, prima di venire.",
+    "text": "Contatti, indirizzo e collegamenti dell’app ufficiale, raccolti qui.",
+    "items": [
+      {
+        "question": "Come posso prenotare?",
+        "answer": "Il salone riceve su appuntamento. Puoi usare l’app ufficiale Barber King o contattare il numero pubblicato per informazioni."
+      },
+      {
+        "question": "Dove si trova il salone?",
+        "answer": "In Via Promessi Sposi 19B, nel Villaggio degli Sposi a Bergamo. Il collegamento alla mappa apre le indicazioni stradali."
+      },
+      {
+        "question": "Dove trovo servizi e prezzi?",
+        "answer": "L’app ufficiale presenta servizi e prezzi indicativi. Verifica i dettagli e il prezzo del servizio prima di confermare la prenotazione."
+      },
+      {
+        "question": "Quali sono gli orari ordinari?",
+        "answer": "Martedì–venerdì 08:00–12:00 e 14:00–19:00; sabato 08:00–18:00. Domenica e lunedì chiuso. Controlla anche le variazioni festive pubblicate dal salone."
+      },
+      {
+        "question": "Posso modificare un appuntamento?",
+        "answer": "La descrizione ufficiale dell’app indica la possibilità di modificare o disdire gli appuntamenti dall’area prenotazioni e consiglia almeno 24 ore di anticipo."
+      },
+      {
+        "question": "Come contatto il salone?",
+        "answer": "Il numero pubblicato è +39 351 773 6361. Puoi chiamare o usare il collegamento WhatsApp. L’indirizzo email indicato è dedicato al supporto dell’app."
+      }
+    ],
+    "contact": "Hai un’altra domanda?",
+    "contactText": "Scrivi direttamente al salone per informazioni aggiornate."
+  },
+  "closing": {
+    "eyebrow": "BARBER KING · BERGAMO",
+    "title": "IL PROSSIMO TAGLIO, SU APPUNTAMENTO.",
+    "text": "Apri l’app ufficiale, consulta le disponibilità o contatta il salone. Ci trovi in Via Promessi Sposi 19B, nel Villaggio degli Sposi."
+  },
+  "footer": {
+    "title": "UN SALONE. UN CONTATTO DIRETTO.",
+    "note": "Anteprima indipendente realizzata per Barber King. Fotografie e video di anteprima illustrativi da Pexels; scena della sala generata con IA. Non ritraggono necessariamente il salone, il personale o i clienti. I lavori originali si aprono tramite il player ufficiale Instagram.",
+    "phoneTitle": "CONTATTO DIRETTO",
+    "appTitle": "APP UFFICIALE",
+    "hoursTitle": "ORARI ORDINARI",
+    "social": "IL PROFILO UFFICIALE",
+    "credits": "Barber King · Bergamo"
+  },
+  "ui": {
+    "book": "PRENOTA",
+    "call": "CHIAMA",
+    "menu": "Menu",
+    "close": "Chiudi",
+    "pause": "Pausa animazioni",
+    "resume": "Riprendi animazioni",
+    "illustration": "Immagine illustrativa",
+    "videoIllustration": "Video illustrativo",
+    "generated": "Scena illustrativa generata con IA",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "play": "Apri video",
+    "post": "Apri post",
+    "native": "CONTENUTO UFFICIALE",
+    "visit": "APRI SU INSTAGRAM",
+    "apple": "App Store · iPhone",
+    "android": "Google Play · Android",
+    "platformTitle": "Prenota con l’app Barber King",
+    "platformText": "Scegli la piattaforma. Il collegamento apre l’app o la pagina ufficiale nello store.",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "email": "Supporto app",
+    "source": "Fonte ufficiale",
+    "docs": "Documentazione"
+  }
+}

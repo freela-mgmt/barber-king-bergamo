@@ -1,0 +1,18 @@
+{
+  "id": "premium-barber-shop",
+  "referenceCatalogId": "ref-d88ad9617774",
+  "source_url": "https://premium-barbershop.ca/",
+  "blueprint": "research/reference-engineering/premium-barber-shop-20261214/blueprint.json",
+  "composition_owner": "reference",
+  "motion_owner": "reference",
+  "palette_typography_owner": "actual UI/UX Pro Max query",
+  "adaptations": [
+    "Original branded film/letterbox intro omitted for rights/performance; immediate independent hero with pause/reduced motion",
+    "Palette and typography from actual UI/UX query, structure from reference",
+    "No source media, Canadian locations/tariffs/reviews/coffee/staff copied",
+    "Own files research-only; five pertinent actual native videos, dated archive text",
+    "Generated illustrative room with TV supplies independent scene; not a photograph of the actual shop",
+    "Verified current holiday poster and primary normal hours replace unsupported testimonials",
+    "Only two verified haircut/beard categories; prices direct in existing app, no invented tariffs"
+  ]
+}

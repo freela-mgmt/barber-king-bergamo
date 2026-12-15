@@ -1,0 +1,15 @@
+{
+  "basePath": "/barber-king-bergamo",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "it-IT"
+      }
+    }
+  }
+}

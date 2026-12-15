@@ -1,0 +1,26 @@
+{
+  "title": "Barber King preview documentation",
+  "description": "T0 independent static preview with measured Premium Barber Shop composition and mandatory UI/UX palette/typography.",
+  "sections": [
+    {
+      "title": "Architecture and configuration",
+      "text": "CmsPort, build-time JSON adapter, ContentFactory and JSON ConfigManager validated with Zod. Shift keys: infra.cms.provider=json, infra.cms.json.locale, infra.config.provider=json, basePath and siteUrl. Native DOM/CSS/requestAnimationFrame motion uses no third-party SDK, so no additional motion adapter is needed. Web/docs static export, no forms/backend/payment/login/data collection."
+    },
+    {
+      "title": "Sources and content",
+      "text": "Primary Instagram/app-store identities confirm one Bergamo address, appointment-only operation, ordinary weekly hours and existing official booking app. Current Christmas schedule from December1,2026 poster retained with source and confirmation note. No invented prices, awards, staff or testimonials. App-support email scope explicit; developer is not identified as shop owner. Historical Google snapshots not published as current rating."
+    },
+    {
+      "title": "Media",
+      "text": "Fifteen own images and five decoded full videos (three with audio, two silent) remain research-only. Five original videos use official native embeds, dated2023\u20132025. Image-post links in moving gallery open actual originals; stock previews are illustrative. Pexels photos/video licensed and independently sourced; original generated room/TV scene is explicitly illustrative, not actual business."
+    },
+    {
+      "title": "Motion and accessibility",
+      "text": "Native RAF walkthrough500vh with110ms exponential response and measured entry clip; three verified captions over independent scenes. TV gallery420vh desktop/360vh mobile, independently calibrated projection and camera movement, opposing30px/s rows with3.2response/decay, hover/focus pause and explicit manual controls. Source branded loading film omitted for rights/performance. Hero crossfade/zoom timing, scroll rail, tab controls and modals retain source affordances. Reduced motion/manual pause expose natural-flow scenes and stop video/rails. Keyboard actions immediate; dialog focus/Escape supported."
+    },
+    {
+      "title": "Release checks",
+      "text": "Required web/docs build/export, direct desktop/mobile visual/functional/media/motion/fidelity review, public verification and mobile Lighthouse. Automated suites, lint, coverage and Storybook disabled. No owned website baseline; noindex preview on public freela-mgmt GitHub Pages. No Firebase deployment."
+    }
+  ]
+}
