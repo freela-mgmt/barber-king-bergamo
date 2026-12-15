@@ -8,6 +8,7 @@ Reference-authoritative review using emil-design-eng, ask-emil routing, animate,
 | Overlapping walkthrough caption fades | Separate caption envelope while photo layers crossfade | Keep reading legible during interpolation; source110ms smoothing retained. |
 | TV projection extended beyond visible viewport | Calibrated independent-image homography and fit | New media coordinates require explicit independent calibration; original scene still never reused. |
 | Paused/reduced elements retained mutated opacity/inert | Reset all scene captions/images and flat-gallery inert | Every factual scene and gallery action remains usable when motion is cancelled. |
+| Inactive picker text inherited60%opacity and failed4.5:1 contrast | Keep full-opacity labels while retaining active/side scale hierarchy | Published Lighthouse identified contrast3.1; semantic palette unchanged. |
 | Unqualified hover and smooth keyboard rail changes | Fine-pointer hover only, immediate keyboard rail changes | Avoid sticky touch hover and keyboard delay. |
 | TV automatic movement without pointer inertia |30px/s opposing rows, hover/focus deceleration3.2, pointer drag and exponential3.2 fling decay, release cleanup | Preserve source discovery behavior; no React render per frame. |
 | Hero plan included unused bundled slider | Active source HeroVideo600ms readiness/8000mszoom implemented; no invented image slideshow | DOM/active component evidence outranks incidental unused CSS. |
